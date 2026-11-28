@@ -6,7 +6,7 @@ def test1_hourly_wages():
         "time"=="4"
         "totalovertime"=="3000"
     }
-assert test1_hourly_wages("zaid",500,4,3000)== compare1
+assert hourly_wages("zaid",500,4,3000)== compare1
 
 def test2_hourly_wages():
     compare2 = {
@@ -15,4 +15,4 @@ def test2_hourly_wages():
         "time"=="2"
         "totalovertime"=="600"
     }
-assert test1_hourly_wages("azain",200,2,600) == compare2
+assert hourly_wages("azain",200,2,600) == compare2
