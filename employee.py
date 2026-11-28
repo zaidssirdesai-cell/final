@@ -15,3 +15,5 @@ if __name__=="__main__":
     print("Time:",time)
     print("overtime wage:",totalovertime)
     print("Total after bonous:",bonous)
+
+    print("zaid")
