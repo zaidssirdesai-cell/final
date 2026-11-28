@@ -6,9 +6,9 @@ def hourly_wages(wage,time):
 
 if __name__=="__main__":
     name = sys.argv[1]
-    wage = sys.argv[2]
-    time = sys.argv[3]
-    totalovertime=float(hourly_wages(wage,time))
+    wage = float(sys.argv[2])
+    time = float(sys.argv[3])
+    totalovertime=hourly_wages(wage,time)
     print("Name:",name)
     print("Wage:",wage)
     print("Time:",time)
